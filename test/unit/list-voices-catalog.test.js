@@ -32,11 +32,11 @@ describe('list-voices selectVoices — catalog-driven, output unchanged', () => 
     assert.ok(voices.find((v) => v.name === 'af_heart').current, 'current voice must be flagged');
   });
 
-  test('elevenlabs → ElevenLabs with the 21 name-to-id voices', () => {
-    const { voices, providerName } = selectVoices('elevenlabs', 'Sarah', '');
+  test('elevenlabs → ElevenLabs with the 19 name-to-id voices', () => {
+    const { voices, providerName } = selectVoices('elevenlabs', 'Talia', '');
     assert.equal(providerName, 'ElevenLabs');
     assert.equal(voices.length, ELEVENLABS_VOICES.length);
-    assert.equal(voices[0].name, 'Sarah');
+    assert.equal(voices[0].name, 'Talia');
   });
 
   test('soprano → Soprano TTS with its single canonical voice', () => {

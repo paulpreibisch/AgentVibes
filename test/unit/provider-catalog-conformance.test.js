@@ -366,7 +366,7 @@ describe('group 5 — voice rules', () => {
       assert.ok(r.ok && r.canonical === v.id, `elevenlabs name ${v.name} did not resolve to its id`);
       assert.ok(validateVoice('elevenlabs', v.id).ok, `raw id ${v.id} passthrough failed`);
     }
-    assert.equal(validateVoice('elevenlabs', 'sarah').canonical, 'EXAVITQu4vr4xnSDxMaL'); // case-insensitive
+    assert.equal(validateVoice('elevenlabs', 'talia').canonical, 'OZ0L6eISlOejga3XjDFt'); // case-insensitive
     assert.equal(validateVoice('elevenlabs', 'Sara').ok, false);
     assert.equal(validateVoice('elevenlabs', 'en_US-lessac').ok, false);
     assert.ok(getProvider('elevenlabs').voices.some((v) => v.name === defaultVoice('elevenlabs')));

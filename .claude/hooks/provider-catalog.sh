@@ -3,12 +3,12 @@
 # provider-catalog.sh — GENERATED FILE. DO NOT EDIT.
 # DO NOT EDIT — generated from src/services/provider-catalog.js
 # Regenerate with: node scripts/generate-provider-catalog.mjs
-# content-hash: sha256:5e717024f1250a8f54d07291256e532606dba7b4a15ab9589305d1af6bba7f35
+# content-hash: sha256:34ea8bdb37454333de0bf024c9bd5d85a35dcb24ead61f6f099917ffccae3d99
 #
 # Bash-3.2-safe catalog accessors (macOS ships bash 3.2 — no associative
 # arrays, no case-modifying parameter expansions). Source this file; do not execute it.
 
-AGENTVIBES_CATALOG_VERSION="5e717024f1250a8f"
+AGENTVIBES_CATALOG_VERSION="34ea8bdb37454333"
 
 # Guard against double-sourcing.
 [ -n "${_AGENTVIBES_PROVIDER_CATALOG_LOADED:-}" ] && return 0
@@ -38,7 +38,7 @@ catalog_default_voice() {
     soprano) printf '%s' 'soprano-default' ;;
     piper) printf '%s' 'en_US-lessac-medium' ;;
     kokoro) printf '%s' 'af_heart' ;;
-    elevenlabs) printf '%s' 'Sarah' ;;
+    elevenlabs) printf '%s' 'Talia' ;;
     macos) printf '%s' 'Samantha' ;;
     windows-sapi) printf '%s' '' ;;
     windows-piper) printf '%s' 'en_US-lessac-medium' ;;
@@ -90,7 +90,7 @@ catalog_list_voices() {
       printf '%s\n' 'af_heart' 'af_alloy' 'af_aoede' 'af_bella' 'af_jessica' 'af_kore' 'af_nicole' 'af_nova' 'af_river' 'af_sarah' 'af_sky' 'am_adam' 'am_echo' 'am_eric' 'am_fenrir' 'am_liam' 'am_michael' 'am_onyx' 'am_puck' 'bf_alice' 'bf_emma' 'bf_isabella' 'bf_lily' 'bm_daniel' 'bm_fable' 'bm_george' 'bm_lewis' 'jf_alpha' 'jf_gongitsune' 'jf_nezumi' 'jf_tebukuro' 'jm_kumo' 'zf_xiaobei' 'zf_xiaoni' 'zf_xiaoxiao' 'zf_xiaoyi' 'zm_yunxi' 'zm_yunxia' 'zm_yunyang' 'ef_dora' 'em_alex' 'em_santa' 'ff_siwis' 'hf_alpha' 'hm_omega' 'if_sara' 'im_nicola' 'pf_dora' 'pm_alex' 'pm_santa' 'kf_alpha' 'km_hyunsu'
       ;;
     elevenlabs)
-      printf '%s\n' 'Sarah' 'Roger' 'Laura' 'Charlie' 'George' 'Callum' 'River' 'Harry' 'Liam' 'Alice' 'Matilda' 'Will' 'Jessica' 'Eric' 'Bella' 'Chris' 'Brian' 'Daniel' 'Lily' 'Adam' 'Bill'
+      printf '%s\n' 'Talia' 'Darian' 'Elara' 'Baxter' 'Eldrin' 'Callum' 'Elowen' 'Kaelen' 'Lawrence' 'Alicia' 'Maisie' 'Warren' 'Jade' 'Eddie' 'Caleb' 'Sawyer' 'Finley' 'Florence' 'Wyatt'
       ;;
     macos)
       : # (none — enumerated at runtime)
@@ -118,27 +118,25 @@ catalog_validate_voice() {
       return 1 ;;
     elevenlabs)
       case "$_lc" in
-        'sarah') printf '%s' 'EXAVITQu4vr4xnSDxMaL'; return 0 ;;
-        'roger') printf '%s' 'CwhRBWXzGAHq8TQ4Fs17'; return 0 ;;
-        'laura') printf '%s' 'FGY2WhTYpPnrIDTdsKH5'; return 0 ;;
-        'charlie') printf '%s' 'IKne3meq5aSn9XLyUdCD'; return 0 ;;
-        'george') printf '%s' 'JBFqnCBsd6RMkjVDRZzb'; return 0 ;;
-        'callum') printf '%s' 'N2lVS1w4EtoT3dr4eOWO'; return 0 ;;
-        'river') printf '%s' 'SAz9YHcvj6GT2YYXdXww'; return 0 ;;
-        'harry') printf '%s' 'SOYHLrjzK2X1ezoPC6cr'; return 0 ;;
-        'liam') printf '%s' 'TX3LPaxmHKxFdv7VOQHJ'; return 0 ;;
-        'alice') printf '%s' 'Xb7hH8MSUJpSbSDYk0k2'; return 0 ;;
-        'matilda') printf '%s' 'XrExE9yKIg1WjnnlVkGX'; return 0 ;;
-        'will') printf '%s' 'bIHbv24MWmeRgasZH58o'; return 0 ;;
-        'jessica') printf '%s' 'cgSgspJ2msm6clMCkdW9'; return 0 ;;
-        'eric') printf '%s' 'cjVigY5qzO86Huf0OWal'; return 0 ;;
-        'bella') printf '%s' 'hpp4J3VqNfWAUOO0d1Us'; return 0 ;;
-        'chris') printf '%s' 'iP95p4xoKVk53GoZ742B'; return 0 ;;
-        'brian') printf '%s' 'nPczCjzI2devNBz1zQrb'; return 0 ;;
-        'daniel') printf '%s' 'onwK4e9ZLuTAKqWW03F9'; return 0 ;;
-        'lily') printf '%s' 'pFZP5JQG7iQjIQuC4Bku'; return 0 ;;
-        'adam') printf '%s' 'pNInz6obpgDQGcFmaJgB'; return 0 ;;
-        'bill') printf '%s' 'pqHfZKP75CvOlQylNhV4'; return 0 ;;
+        'talia') printf '%s' 'OZ0L6eISlOejga3XjDFt'; return 0 ;;
+        'darian') printf '%s' 'gOupLcAkjEnguROwi4oS'; return 0 ;;
+        'elara') printf '%s' 'WQP7cQUF5aAS6Axh5yaa'; return 0 ;;
+        'baxter') printf '%s' 'jSuBIjxMKhqIfb0wCK1F'; return 0 ;;
+        'eldrin') printf '%s' '6WwXjDDEMyNmFG95zycZ'; return 0 ;;
+        'callum') printf '%s' '5OSluWlAJntR1KG2pWaB'; return 0 ;;
+        'elowen') printf '%s' 'dvbL7qkNGZY1IqPGZAjM'; return 0 ;;
+        'kaelen') printf '%s' '10NkTYmU7tSz3Kkl3Lex'; return 0 ;;
+        'lawrence') printf '%s' 'ktkP7Nsj67dw2zcplQYt'; return 0 ;;
+        'alicia') printf '%s' 'BFd5oBc2DDna33pSi4Gf'; return 0 ;;
+        'maisie') printf '%s' 'QtY3JBOUKEB5xzrRfOKc'; return 0 ;;
+        'warren') printf '%s' '7QN34D2r3hCNwbOYIeK0'; return 0 ;;
+        'jade') printf '%s' 'g7LVvkPWALzPxOQbF6OE'; return 0 ;;
+        'eddie') printf '%s' 'l7kNoIfnJKPg7779LI2t'; return 0 ;;
+        'caleb') printf '%s' 'AaOhDHYJ1XLZk74lXhdE'; return 0 ;;
+        'sawyer') printf '%s' '8dEUmyPMdDdK91vboYih'; return 0 ;;
+        'finley') printf '%s' 'fnYMz3F5gMEDGMWcH1ex'; return 0 ;;
+        'florence') printf '%s' '22N9cF8z0o7y23njdyaY'; return 0 ;;
+        'wyatt') printf '%s' 'FrS6cKLB1wg4WYgPa9GW'; return 0 ;;
       esac
       [[ "$_v" =~ ^[A-Za-z0-9]{20}$ ]] && { printf '%s' "$_v"; return 0; }
       return 1 ;;

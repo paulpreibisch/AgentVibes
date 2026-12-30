@@ -24,7 +24,7 @@ import { receiverProviderId } from '../../services/tts-engine-service.js';
  * (Kokoro or ElevenLabs) from the Provider Catalog SSOT. Returns null for Piper
  * ids so getVoiceMeta falls through to its Piper resolution. This keeps the
  * picker's labels/gender correct once non-Piper voices are listed — otherwise
- * a raw ElevenLabs id (EXAVITQu4vr4xnSDxMaL) would render as its own name,
+ * a raw ElevenLabs id (OZ0L6eISlOejga3XjDFt) would render as its own name,
  * gender '—', provider 'Piper'.
  */
 function catalogVoiceMeta(voiceId) {

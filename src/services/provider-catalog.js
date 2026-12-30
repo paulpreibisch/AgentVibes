@@ -30,32 +30,30 @@
  * re-exports these for back-compat).
  * ------------------------------------------------------------------ */
 
-/** ElevenLabs DEFAULT-LIBRARY voices (voice_id + display metadata), available to
- * every API key. Community/library voices that must be added to an account first
- * are intentionally excluded so a switch can't fail at synth time. Mirrored on
- * the shell side by .claude/hooks/elevenlabs-voices.sh (parity-guarded). */
+/** ElevenLabs Infinity replacement voices (voice_id + display metadata) for
+ * the Default voices retiring on December 31, 2026. Note: Voice Library voices
+ * require a paid ElevenLabs API plan. Mirrored on the shell side by
+ * .claude/hooks/elevenlabs-voices.sh (parity-guarded). */
 const ELEVENLABS_VOICES = [
-  { id: 'EXAVITQu4vr4xnSDxMaL', name: 'Sarah',   gender: 'Female', lang: 'en-US', desc: 'Mature, reassuring'      },
-  { id: 'CwhRBWXzGAHq8TQ4Fs17', name: 'Roger',   gender: 'Male',   lang: 'en-US', desc: 'Laid-back, casual'       },
-  { id: 'FGY2WhTYpPnrIDTdsKH5', name: 'Laura',   gender: 'Female', lang: 'en-US', desc: 'Enthusiast, quirky'      },
-  { id: 'IKne3meq5aSn9XLyUdCD', name: 'Charlie', gender: 'Male',   lang: 'en-AU', desc: 'Deep, confident'         },
-  { id: 'JBFqnCBsd6RMkjVDRZzb', name: 'George',  gender: 'Male',   lang: 'en-GB', desc: 'Warm storyteller'        },
-  { id: 'N2lVS1w4EtoT3dr4eOWO', name: 'Callum',  gender: 'Male',   lang: 'en-US', desc: 'Husky trickster'         },
-  { id: 'SAz9YHcvj6GT2YYXdXww', name: 'River',   gender: '',       lang: 'en-US', desc: 'Relaxed, neutral'        },
-  { id: 'SOYHLrjzK2X1ezoPC6cr', name: 'Harry',   gender: 'Male',   lang: 'en-US', desc: 'Fierce warrior'          },
-  { id: 'TX3LPaxmHKxFdv7VOQHJ', name: 'Liam',    gender: 'Male',   lang: 'en-US', desc: 'Energetic creator'       },
-  { id: 'Xb7hH8MSUJpSbSDYk0k2', name: 'Alice',   gender: 'Female', lang: 'en-GB', desc: 'Clear educator'          },
-  { id: 'XrExE9yKIg1WjnnlVkGX', name: 'Matilda', gender: 'Female', lang: 'en-US', desc: 'Knowledgable, pro'       },
-  { id: 'bIHbv24MWmeRgasZH58o', name: 'Will',    gender: 'Male',   lang: 'en-US', desc: 'Relaxed optimist'        },
-  { id: 'cgSgspJ2msm6clMCkdW9', name: 'Jessica', gender: 'Female', lang: 'en-US', desc: 'Playful, bright'         },
-  { id: 'cjVigY5qzO86Huf0OWal', name: 'Eric',    gender: 'Male',   lang: 'en-US', desc: 'Smooth, trustworthy'     },
-  { id: 'hpp4J3VqNfWAUOO0d1Us', name: 'Bella',   gender: 'Female', lang: 'en-US', desc: 'Professional, warm'      },
-  { id: 'iP95p4xoKVk53GoZ742B', name: 'Chris',   gender: 'Male',   lang: 'en-US', desc: 'Charming, down-to-earth' },
-  { id: 'nPczCjzI2devNBz1zQrb', name: 'Brian',   gender: 'Male',   lang: 'en-US', desc: 'Deep, comforting'        },
-  { id: 'onwK4e9ZLuTAKqWW03F9', name: 'Daniel',  gender: 'Male',   lang: 'en-GB', desc: 'Steady broadcaster'      },
-  { id: 'pFZP5JQG7iQjIQuC4Bku', name: 'Lily',    gender: 'Female', lang: 'en-GB', desc: 'Velvety actress'         },
-  { id: 'pNInz6obpgDQGcFmaJgB', name: 'Adam',    gender: 'Male',   lang: 'en-US', desc: 'Dominant, firm'          },
-  { id: 'pqHfZKP75CvOlQylNhV4', name: 'Bill',    gender: 'Male',   lang: 'en-US', desc: 'Wise, mature'            },
+  { id: 'OZ0L6eISlOejga3XjDFt', name: 'Talia',    gender: 'Female', lang: 'en-US', desc: 'Mature, reassuring'      },
+  { id: 'gOupLcAkjEnguROwi4oS', name: 'Darian',   gender: 'Male',   lang: 'en-US', desc: 'Laid-back, casual'       },
+  { id: 'WQP7cQUF5aAS6Axh5yaa', name: 'Elara',    gender: 'Female', lang: 'en-US', desc: 'Enthusiast, quirky'      },
+  { id: 'jSuBIjxMKhqIfb0wCK1F', name: 'Baxter',   gender: 'Male',   lang: 'en-AU', desc: 'Deep, confident'         },
+  { id: '6WwXjDDEMyNmFG95zycZ', name: 'Eldrin',   gender: 'Male',   lang: 'en-GB', desc: 'Warm storyteller'        },
+  { id: '5OSluWlAJntR1KG2pWaB', name: 'Callum',   gender: 'Male',   lang: 'en-US', desc: 'Husky trickster'         },
+  { id: 'dvbL7qkNGZY1IqPGZAjM', name: 'Elowen',   gender: '',       lang: 'en-US', desc: 'Relaxed, neutral'        },
+  { id: '10NkTYmU7tSz3Kkl3Lex', name: 'Kaelen',   gender: 'Male',   lang: 'en-US', desc: 'Fierce warrior'          },
+  { id: 'ktkP7Nsj67dw2zcplQYt', name: 'Lawrence', gender: 'Male',   lang: 'en-US', desc: 'Energetic creator'       },
+  { id: 'BFd5oBc2DDna33pSi4Gf', name: 'Alicia',   gender: 'Female', lang: 'en-GB', desc: 'Clear educator'          },
+  { id: 'QtY3JBOUKEB5xzrRfOKc', name: 'Maisie',   gender: 'Female', lang: 'en-US', desc: 'Knowledgable, pro'       },
+  { id: '7QN34D2r3hCNwbOYIeK0', name: 'Warren',   gender: 'Male',   lang: 'en-US', desc: 'Relaxed optimist'        },
+  { id: 'g7LVvkPWALzPxOQbF6OE', name: 'Jade',     gender: 'Female', lang: 'en-US', desc: 'Playful, bright'         },
+  { id: 'l7kNoIfnJKPg7779LI2t', name: 'Eddie',    gender: 'Male',   lang: 'en-US', desc: 'Smooth, trustworthy'     },
+  { id: 'AaOhDHYJ1XLZk74lXhdE', name: 'Caleb',    gender: 'Male',   lang: 'en-US', desc: 'Charming, down-to-earth' },
+  { id: '8dEUmyPMdDdK91vboYih', name: 'Sawyer',   gender: 'Male',   lang: 'en-US', desc: 'Deep, comforting'        },
+  { id: 'fnYMz3F5gMEDGMWcH1ex', name: 'Finley',   gender: 'Male',   lang: 'en-GB', desc: 'Steady broadcaster'      },
+  { id: '22N9cF8z0o7y23njdyaY', name: 'Florence', gender: 'Female', lang: 'en-GB', desc: 'Velvety actress'         },
+  { id: 'FrS6cKLB1wg4WYgPa9GW', name: 'Wyatt',    gender: 'Male',   lang: 'en-US', desc: 'Wise, mature'            },
 ];
 
 /** Kokoro voice ids. Gender is encoded in the id: the 2nd char is f|m. */
@@ -156,7 +154,7 @@ const RECORDS = [
     displayName: 'ElevenLabs',
     voiceModel: 'name-to-id',
     voices: ELEVENLABS_VOICES,
-    defaultVoice: 'Sarah',
+    defaultVoice: 'Talia',
     runtime: { unix: 'play-tts-elevenlabs.sh', windows: null, darwinOnly: false }, // ← no ps1 runtime; the contradiction, now data
     requires: 'api-key',
   },

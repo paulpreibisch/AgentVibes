@@ -173,7 +173,7 @@ const NATIVE_ENGINE_VOICES = {
   'macos-say': { id: 'macos-say',       label: 'macOS Say'                },
   // elevenlabs is handled by its own multi-voice picker (see ELEVENLABS_VOICES);
   // the id here is the default voice assigned when the engine is first selected.
-  elevenlabs:  { id: 'EXAVITQu4vr4xnSDxMaL', label: 'ElevenLabs'           },
+  elevenlabs:  { id: 'OZ0L6eISlOejga3XjDFt', label: 'ElevenLabs'           },
 };
 
 // SAPI and macOS Say are NATIVE but MULTI-voice (many built-in system voices),
@@ -195,7 +195,7 @@ function defaultVoiceForEngine(engine) {
 // accepts raw IDs directly (its ^[a-zA-Z0-9]{10,40}$ path), so there is no
 // name→id map to keep in sync. Custom/cloned account voices are NOT listed here
 // (that needs a live API fetch); add them on elevenlabs.io to use their IDs.
-const ELEVENLABS_DEFAULT_VOICE_ID = 'EXAVITQu4vr4xnSDxMaL'; // Sarah
+const ELEVENLABS_DEFAULT_VOICE_ID = 'OZ0L6eISlOejga3XjDFt'; // Talia
 // ELEVENLABS_VOICES is imported from services/provider-voice-catalog.js (single source of truth).
 
 /** Returns the friendly name for an ElevenLabs voice_id, or null if unknown. */

@@ -171,9 +171,9 @@ describe('_buildFields voice getValue shows native engine label', () => {
       'provider-voice-catalog shim must re-export ELEVENLABS_VOICES');
     assert.ok(providerCatalogSrc.includes('ELEVENLABS_VOICES'),
       'provider-catalog (SSOT) must define ELEVENLABS_VOICES');
-    // Sanity: at least ~20 premade voices listed in the SSOT catalog
+    // Sanity: at least 19 official ElevenLabs Infinity replacement voices listed in the SSOT catalog
     const ids = (providerCatalogSrc.match(/id: '[A-Za-z0-9]{20}'/g) || []).length;
-    assert.ok(ids >= 20, `expected >=20 ElevenLabs voice IDs, found ${ids}`);
+    assert.ok(ids >= 19, `expected >=19 ElevenLabs voice IDs, found ${ids}`);
   });
 });
 

@@ -92,11 +92,11 @@ if [[ -f "$SCRIPT_DIR/elevenlabs-voices.sh" ]]; then
 else
   # Minimal fallback so speech still works if the catalog file is missing.
   # bash-3.2-safe: no associative array, case-statement resolver.
-  ELEVENLABS_DEFAULT_VOICE="Sarah"
+  ELEVENLABS_DEFAULT_VOICE="Talia"
   elevenlabs_resolve_voice() {
     local q="${1:-}"; [[ -z "$q" ]] && return 1
     case "$(printf '%s' "$q" | tr '[:upper:]' '[:lower:]')" in
-      sarah) printf %s "EXAVITQu4vr4xnSDxMaL"; return 0 ;;
+      talia|sarah) printf %s "OZ0L6eISlOejga3XjDFt"; return 0 ;;
     esac
     [[ "$q" =~ ^[A-Za-z0-9]{20}$ ]] && { printf %s "$q"; return 0; }
     return 1

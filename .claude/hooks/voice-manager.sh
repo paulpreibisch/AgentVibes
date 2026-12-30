@@ -521,8 +521,8 @@ case "$1" in
       else
         echo "❌ ElevenLabs voice not found: $VOICE_NAME"
         echo ""
-        echo "ElevenLabs voices include: Sarah, Roger, Laura, George, Callum, Alice,"
-        echo "Matilda, Will, Jessica, Eric, Brian, Daniel, Lily, Bill (or a raw voice_id)."
+        echo "ElevenLabs voices include: Talia, Darian, Elara, Eldrin, Callum, Alicia,"
+        echo "Maisie, Warren, Jade, Eddie, Sawyer, Finley, Florence, Wyatt (or a raw voice_id)."
         echo ""
         echo "List all ElevenLabs voices with: /agent-vibes:list"
         exit 1

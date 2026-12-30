@@ -1,16 +1,16 @@
 # provider-catalog.ps1 — GENERATED FILE. DO NOT EDIT.
 # DO NOT EDIT — generated from src/services/provider-catalog.js
 # Regenerate with: node scripts/generate-provider-catalog.mjs
-# content-hash: sha256:5e717024f1250a8f54d07291256e532606dba7b4a15ab9589305d1af6bba7f35
+# content-hash: sha256:34ea8bdb37454333de0bf024c9bd5d85a35dcb24ead61f6f099917ffccae3d99
 # Dot-source this file to load the catalog accessors; do not execute it.
 
-$script:AgentVibesCatalogVersion = '5e717024f1250a8f'
+$script:AgentVibesCatalogVersion = '34ea8bdb37454333'
 
 $script:CatalogDefaults = @{
   'soprano' = 'soprano-default'
   'piper' = 'en_US-lessac-medium'
   'kokoro' = 'af_heart'
-  'elevenlabs' = 'Sarah'
+  'elevenlabs' = 'Talia'
   'macos' = 'Samantha'
   'windows-sapi' = ''
   'windows-piper' = 'en_US-lessac-medium'
@@ -42,34 +42,32 @@ $script:CatalogVoices = @{
   'soprano' = @('soprano-default')
   'piper' = @()
   'kokoro' = @('af_heart','af_alloy','af_aoede','af_bella','af_jessica','af_kore','af_nicole','af_nova','af_river','af_sarah','af_sky','am_adam','am_echo','am_eric','am_fenrir','am_liam','am_michael','am_onyx','am_puck','bf_alice','bf_emma','bf_isabella','bf_lily','bm_daniel','bm_fable','bm_george','bm_lewis','jf_alpha','jf_gongitsune','jf_nezumi','jf_tebukuro','jm_kumo','zf_xiaobei','zf_xiaoni','zf_xiaoxiao','zf_xiaoyi','zm_yunxi','zm_yunxia','zm_yunyang','ef_dora','em_alex','em_santa','ff_siwis','hf_alpha','hm_omega','if_sara','im_nicola','pf_dora','pm_alex','pm_santa','kf_alpha','km_hyunsu')
-  'elevenlabs' = @('Sarah','Roger','Laura','Charlie','George','Callum','River','Harry','Liam','Alice','Matilda','Will','Jessica','Eric','Bella','Chris','Brian','Daniel','Lily','Adam','Bill')
+  'elevenlabs' = @('Talia','Darian','Elara','Baxter','Eldrin','Callum','Elowen','Kaelen','Lawrence','Alicia','Maisie','Warren','Jade','Eddie','Caleb','Sawyer','Finley','Florence','Wyatt')
   'macos' = @()
   'windows-sapi' = @()
   'windows-piper' = @()
 }
 
 $script:CatalogElevenLabs = @{
-  'sarah' = 'EXAVITQu4vr4xnSDxMaL'
-  'roger' = 'CwhRBWXzGAHq8TQ4Fs17'
-  'laura' = 'FGY2WhTYpPnrIDTdsKH5'
-  'charlie' = 'IKne3meq5aSn9XLyUdCD'
-  'george' = 'JBFqnCBsd6RMkjVDRZzb'
-  'callum' = 'N2lVS1w4EtoT3dr4eOWO'
-  'river' = 'SAz9YHcvj6GT2YYXdXww'
-  'harry' = 'SOYHLrjzK2X1ezoPC6cr'
-  'liam' = 'TX3LPaxmHKxFdv7VOQHJ'
-  'alice' = 'Xb7hH8MSUJpSbSDYk0k2'
-  'matilda' = 'XrExE9yKIg1WjnnlVkGX'
-  'will' = 'bIHbv24MWmeRgasZH58o'
-  'jessica' = 'cgSgspJ2msm6clMCkdW9'
-  'eric' = 'cjVigY5qzO86Huf0OWal'
-  'bella' = 'hpp4J3VqNfWAUOO0d1Us'
-  'chris' = 'iP95p4xoKVk53GoZ742B'
-  'brian' = 'nPczCjzI2devNBz1zQrb'
-  'daniel' = 'onwK4e9ZLuTAKqWW03F9'
-  'lily' = 'pFZP5JQG7iQjIQuC4Bku'
-  'adam' = 'pNInz6obpgDQGcFmaJgB'
-  'bill' = 'pqHfZKP75CvOlQylNhV4'
+  'talia' = 'OZ0L6eISlOejga3XjDFt'
+  'darian' = 'gOupLcAkjEnguROwi4oS'
+  'elara' = 'WQP7cQUF5aAS6Axh5yaa'
+  'baxter' = 'jSuBIjxMKhqIfb0wCK1F'
+  'eldrin' = '6WwXjDDEMyNmFG95zycZ'
+  'callum' = '5OSluWlAJntR1KG2pWaB'
+  'elowen' = 'dvbL7qkNGZY1IqPGZAjM'
+  'kaelen' = '10NkTYmU7tSz3Kkl3Lex'
+  'lawrence' = 'ktkP7Nsj67dw2zcplQYt'
+  'alicia' = 'BFd5oBc2DDna33pSi4Gf'
+  'maisie' = 'QtY3JBOUKEB5xzrRfOKc'
+  'warren' = '7QN34D2r3hCNwbOYIeK0'
+  'jade' = 'g7LVvkPWALzPxOQbF6OE'
+  'eddie' = 'l7kNoIfnJKPg7779LI2t'
+  'caleb' = 'AaOhDHYJ1XLZk74lXhdE'
+  'sawyer' = '8dEUmyPMdDdK91vboYih'
+  'finley' = 'fnYMz3F5gMEDGMWcH1ex'
+  'florence' = '22N9cF8z0o7y23njdyaY'
+  'wyatt' = 'FrS6cKLB1wg4WYgPa9GW'
 }
 
 function Get-CatalogCanonicalProvider {

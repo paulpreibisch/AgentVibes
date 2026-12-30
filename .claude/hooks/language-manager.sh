@@ -226,7 +226,7 @@ is_voice_multilingual() {
     local voice="$1"
 
     # List of multilingual voices (must all exist in the ElevenLabs catalog)
-    local multilingual_voices=("Bella" "Matilda")
+    local multilingual_voices=("Talia" "Maisie")
 
     for mv in "${multilingual_voices[@]}"; do
         if [[ "$voice" == "$mv" ]]; then
