@@ -46,8 +46,8 @@ describe('voicesForProvider()', () => {
   test('elevenlabs: ids and genders from the catalog', () => {
     const pool = voicesForProvider('elevenlabs');
     assert.equal(pool.length, ELEVENLABS_VOICES.length);
-    assert.equal(pool.find(v => v.id === 'EXAVITQu4vr4xnSDxMaL').gender, 'Female'); // Sarah
-    assert.equal(pool.find(v => v.id === 'pNInz6obpgDQGcFmaJgB').gender, 'Male');   // Adam
+    assert.equal(pool.find(v => v.id === 'OZ0L6eISlOejga3XjDFt').gender, 'Female'); // Talia
+    assert.equal(pool.find(v => v.id === '6WwXjDDEMyNmFG95zycZ').gender, 'Male');   // Eldrin
   });
 
   test('single-voice provider (soprano): one synthetic entry', () => {

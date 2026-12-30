@@ -152,7 +152,7 @@ switch ($Command) {
         # which exist there (the same class of bug design row 21 found in the
         # now-deleted learn-manager.sh). Parity-asserted against the catalog by
         # test/unit/provider-catalog-conformance.test.js.
-        $multilingual = @("Bella", "Matilda")
+        $multilingual = @("Talia", "Maisie")
         if ($Arg1 -in $multilingual) { Write-Output "yes" } else { Write-Output "no" }
     }
 

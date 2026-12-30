@@ -269,6 +269,8 @@ function generateProviderCatalogSh() {
 function generateElevenlabsVoicesSh() {
   const el = elevenlabsPairs();
   const names = el.map((p) => p.name);
+  const elRec = records().find((x) => x.id === 'elevenlabs');
+  const elDefault = elRec ? elRec.defaultVoice : 'Talia';
 
   let body = '';
   body += '# Guard against double-sourcing.\n';
@@ -276,7 +278,7 @@ function generateElevenlabsVoicesSh() {
   body += '_AGENTVIBES_ELEVENLABS_VOICES_LOADED=1\n\n';
 
   body += '# Default voice used when none is configured.\n';
-  body += 'ELEVENLABS_DEFAULT_VOICE="Sarah"\n\n';
+  body += `ELEVENLABS_DEFAULT_VOICE="${elDefault}"\n\n`;
 
   body += '# Print the catalog voice names, one per line (bash-3.2-safe replacement for the\n';
   body += '# old associative-array key expansion "${!ELEVENLABS_VOICE_IDS[@]}").\n';
@@ -306,9 +308,9 @@ function generateElevenlabsVoicesSh() {
   return wrapBash('elevenlabs-voices.sh', body, {
     extra: 'SINGLE SOURCE OF TRUTH for the ElevenLabs voice catalog on the shell side.\n'
       + '# Source it, do not execute it. Consumed by play-tts-elevenlabs.sh and\n'
-      + '# voice-manager.sh. These are the ElevenLabs DEFAULT-LIBRARY voices — available to\n'
-      + '# every API key (community/library voices that must be added to an account first are\n'
-      + '# intentionally excluded so a switch can\'t fail at synth time).',
+      + '# voice-manager.sh. These are ElevenLabs Infinity replacement voices for the\n'
+      + '# Default voices retiring on December 31, 2026 (Voice Library voices require\n'
+      + '# a paid ElevenLabs API plan).',
   });
 }
 

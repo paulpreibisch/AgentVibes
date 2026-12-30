@@ -36,7 +36,7 @@ const TTS_ENGINES = [
     requiresApiKey: false,
   },
   {
-    id: 'elevenlabs', name: 'ElevenLabs', desc: 'Premium cloud voices — free tier available, 32+ languages', native: false,
+    id: 'elevenlabs', name: 'ElevenLabs', desc: 'Premium cloud voices — paid plan needed for built-in voices, 32+ languages', native: false,
     installCmd: `echo "Set ELEVENLABS_API_KEY in your shell profile. Free key at elevenlabs.io"`,
     requiresApiKey: true,
     apiKeyEnvVar: 'ELEVENLABS_API_KEY',

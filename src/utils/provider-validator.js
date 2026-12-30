@@ -475,7 +475,7 @@ export function getProviderInstallCommand(providerName) {
     soprano: 'pip install soprano-tts',
     piper: 'pip install piper-tts',
     kokoro: 'pip install kokoro-onnx soundfile numpy',
-    elevenlabs: 'export ELEVENLABS_API_KEY=your_key  # get free key at elevenlabs.io',
+    elevenlabs: 'export ELEVENLABS_API_KEY=your_key  # get a key at elevenlabs.io (paid plan)',
     // macOS Say and Windows SAPI are built-in, no install needed
   };
 

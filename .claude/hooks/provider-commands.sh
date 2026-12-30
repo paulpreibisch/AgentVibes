@@ -162,7 +162,7 @@ provider_list() {
       echo "│   ElevenLabs    Premium cloud      ⭐⭐⭐⭐⭐  [needs key]  │"
     fi
   fi
-  echo "│   Cost: Free tier available  32+ languages  Offline: No     │"
+  echo "│   Cost: Paid plan for API    32+ languages  Offline: No     │"
   echo "│   Key:  export ELEVENLABS_API_KEY=your_key                  │"
   echo "│                                                              │"
 
