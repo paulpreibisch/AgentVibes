@@ -503,7 +503,7 @@ export function createSettingsTab(screen, services) {
         : '';
       return `${engine.name} needs an API key.\n\n`
         + `Set ${engine.apiKeyEnvVar} in your shell profile${keyHint}.\n\n`
-        + `Get a free key at elevenlabs.io, then reopen this menu.`;
+        + `Get a key at elevenlabs.io (built-in voices need a paid plan), then reopen this menu.`;
     }
     if (engine.installCmd && !/^echo /.test(engine.installCmd)) {
       return `${engine.name} isn't installed yet.\n\nInstall it with:\n  ${engine.installCmd}\n\nThen reopen this menu.`;

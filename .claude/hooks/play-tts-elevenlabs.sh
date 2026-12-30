@@ -79,7 +79,7 @@ if [[ -z "$API_KEY" ]]; then
   echo "   Set it one of two ways:" >&2
   echo "   1. export ELEVENLABS_API_KEY=your_key  (add to ~/.bashrc or ~/.zshrc)" >&2
   echo "   2. echo 'your_key' > ~/.agentvibes/elevenlabs-key.txt && chmod 600 ~/.agentvibes/elevenlabs-key.txt" >&2
-  echo "   Get a free key at: https://elevenlabs.io" >&2
+  echo "   Get a key at: https://elevenlabs.io (built-in voices need a paid plan for API use)" >&2
   exit 2
 fi
 
